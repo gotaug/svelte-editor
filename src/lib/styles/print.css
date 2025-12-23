@@ -1,0 +1,21 @@
+@media print {
+  body {
+    background: white;
+    margin: 0;
+    padding: 0;
+  }
+
+  .page-shadow {
+    box-shadow: none !important;
+  }
+
+  [class*="toolbar"],
+  [class*="Toolbar"],
+  button {
+    display: none !important;
+  }
+
+  .page-content {
+    page-break-after: always;
+  }
+}
